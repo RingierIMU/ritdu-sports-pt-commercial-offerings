@@ -13,8 +13,8 @@
     },
     "specs": {
       "Dimensões": "800×600 px · 768×1024 px",
-      "Tipos de ficheiro": "JPG / PNG / GIF / MP4",
-      "Tamanho máx.": "300 KB (JPG / PNG / GIF) · 900 KB (MP4)",
+      "Tipos de ficheiro": "JPG / PNG / GIF",
+      "Tamanho máx.": "300 KB",
       "Dispositivos": "DESKTOP · TABLET · SMARTPHONE",
       "CPM": "HP / ROS 240 € · CANAIS 260 €"
     }
@@ -52,7 +52,7 @@
     "summary": "Efeito de abertura e fecho integrado com o conteúdo da página. Encerra automaticamente após 12 segundos ou através do botão de fechar.",
     "specs": {
       "Dimensões": "800×600 px · 768×1024 px",
-      "Tipos de ficheiro": "JPG / PNG / MP4",
+      "Tipos de ficheiro": "JPG / PNG",
       "Tamanho máx.": "950 KB",
       "Dispositivos": "DESKTOP · TABLET · SMARTPHONE",
       "CPM": "HP / ROS 320 € · CANAIS 350 €"
@@ -73,6 +73,7 @@
       "Dimensões": "1920×1080 px · 1080×1920 px",
       "Tipos de ficheiro": "JPG / PNG",
       "Tamanho máx.": "950 KB",
+      "Safe Zone": "Todos os elementos essenciais (texto, logótipos, CTA e informação legal) devem permanecer dentro desta área. O conteúdo fora da área segura poderá ser cortado em diferentes resoluções.<br><button type=\"button\" popovertarget=\"safezone-desktop\" title=\"Clique para ampliar\" style=\"padding:0;border:0;background:none;cursor:zoom-in;margin-top:8px;vertical-align:top\"><img src=\"digital/topscroll_safezone_desktop.png\" alt=\"Safe Zone desktop (clique para ampliar)\" style=\"display:block;max-width:100%;width:300px\"></button><div popover id=\"safezone-desktop\" style=\"padding:0;border:0;box-shadow:0 0 0 100vmax rgba(0,0,0,.75)\"><button type=\"button\" popovertarget=\"safezone-desktop\" popovertargetaction=\"hide\" title=\"Fechar\" style=\"padding:0;border:0;background:none;cursor:zoom-out;display:block\"><img src=\"digital/topscroll_safezone_desktop.png\" alt=\"Safe Zone desktop\" style=\"display:block;width:auto;height:auto;width:min(90vw,1000px)\"></button></div> <button type=\"button\" popovertarget=\"safezone-mobile\" title=\"Clique para ampliar\" style=\"padding:0;border:0;background:none;cursor:zoom-in;margin-top:8px;vertical-align:top\"><img src=\"digital/topscroll_safezone_mobile.png\" alt=\"Safe Zone mobile (clique para ampliar)\" style=\"display:block;max-width:100%;width:150px\"></button><div popover id=\"safezone-mobile\" style=\"padding:0;border:0;box-shadow:0 0 0 100vmax rgba(0,0,0,.75)\"><button type=\"button\" popovertarget=\"safezone-mobile\" popovertargetaction=\"hide\" title=\"Fechar\" style=\"padding:0;border:0;background:none;cursor:zoom-out;display:block\"><img src=\"digital/topscroll_safezone_mobile.png\" alt=\"Safe Zone mobile\" style=\"display:block;width:auto;height:auto;width:min(90vw,50vh)\"></button></div>",
       "Dispositivos": "DESKTOP · TABLET · SMARTPHONE",
       "CPM": "ROS 230 € · CANAIS 250 €"
     }
@@ -90,7 +91,7 @@
     "summary": "Colocado entre texto de ARTIGOS, quando se percorre a página, a criatividade é desvendada.",
     "specs": {
       "Dimensões": "768×1024 px",
-      "Tipos de ficheiro": "JPG / PNG / MP4",
+      "Tipos de ficheiro": "JPG / PNG",
       "Tamanho máx.": "950 KB",
       "Dispositivos": "DESKTOP · TABLET · SMARTPHONE",
       "CPM": "ARTIGOS ROS 240 € · CANAIS 260 €"
@@ -149,8 +150,9 @@
     },
     "specs": {
       "Dimensões": "<a href=\"digital/template_billboard_xxl_abola.zip\" target=\"_blank\" download>TEMPLATE</a>",
-      "Tipos de ficheiro": "JPG / PNG / GIF / MP4",
+      "Tipos de ficheiro": "JPG / PNG / GIF",
       "Tamanho máx.": "500 KB",
+      "Observação": "Enviar duas criatividades, identificadas com os nomes Open e Close (ex.: Open_XXL, Close_XXL)",
       "Dispositivos": "DESKTOP · TABLET · SMARTPHONE",
       "CPM": "HP 240 €"
     }
@@ -209,8 +211,8 @@
     },
     "specs": {
       "Dimensões": "300×250 px",
-      "Tipos de ficheiro": "HTML5 / JPG / PNG / GIF / MP4",
-      "Tamanho máx.": "100 KB (HTML5 / JPG / PNG / GIF) · 900 KB (MP4)",
+      "Tipos de ficheiro": "HTML5 / JPG / PNG / GIF",
+      "Tamanho máx.": "100 KB",
       "Dispositivos": "DESKTOP · TABLET · SMARTPHONE",
       "CPM": "HP / ROS 90 € · CANAIS 110 €"
     }
@@ -228,8 +230,8 @@
     },
     "specs": {
       "Dimensões": "300×600 px",
-      "Tipos de ficheiro": "HTML5 / JPG / PNG / MP4",
-      "Tamanho máx.": "150 KB (HTML5 / JPG / PNG / GIF) · 900 KB (MP4)",
+      "Tipos de ficheiro": "HTML5 / JPG / PNG",
+      "Tamanho máx.": "150 KB",
       "Dispositivos": "DESKTOP · TABLET · SMARTPHONE",
       "CPM": "HP / ROS 110 € · CANAIS 130 €"
     }
@@ -246,9 +248,9 @@
     },
     "summary": "Formato que aparece no topo das páginas ou entre seccoes na homepage.",
     "specs": {
-      "Dimensões": "1260×220 px · 970×250 px · 728×90 px · 310×100 px",
-      "Tipos de ficheiro": "HTML / JPG / PNG / GIF / MP4",
-      "Tamanho máx.": "250 KB (HTML5 / JPG / PNG / GIF) · 900 KB (MP4)",
+      "Dimensões": "1260×220 px · 970×250 px · 728×90 px · 320×100 px",
+      "Tipos de ficheiro": "HTML5 / JPG / PNG / GIF",
+      "Tamanho máx.": "250 KB",
       "Dispositivos": "DESKTOP · TABLET · SMARTPHONE",
       "CPM": "HP / ROS 200 € · Canais 220 €"
     }
